@@ -1,7 +1,7 @@
 library(ggplot2)
 
 # 1. Import the dataset 
-insurance <- read.csv(file.choose())
+insurance <- read.csv("Dataset/insurance.csv")
 
 # 2. Check the number of rows and columns
 dim(insurance)

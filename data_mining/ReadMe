@@ -1,0 +1,35 @@
+Description:
+
+-------------------------------------------------
+To execute the project correctly, open the
+RStudio project and run the following scripts
+individually in the specified order:
+
+1. Selection.R
+   Import the dataset and perform initial data
+   exploration.
+
+2. Reprocessing.R
+   Check data quality, remove duplicate records,
+   and detect potential outliers.
+
+3. Transformation.R
+   Prepare and transform the data for modeling.
+
+4. Data_Mining.R
+   Apply the selected data mining technique.
+
+5. Evaluation.R
+   Evaluate the model and analyze its results.
+
+Important:
+Execute each script separately using the
+Source button in RStudio.
+
+Do not skip any stage. Each script depends
+on objects created during the previous stages.
+
+Make sure to execute all scripts in the same
+RStudio session so that the required objects
+remain available in the Environment.
+------------------------------------------
